@@ -40,6 +40,7 @@ Rust possui uma ótima documentação, um compilador amigável com mensagens de 
 ## PROJETO EM RUST
 ### PREMISSA
 Na ideia do projeto buscamos implementar uma aplicação web que pudesse aplicar e trabalhar com os recursos de segurança do Rust. Portanto, projetamos uma aplicação que trabalha com criptografia de senhas e armazena documentos txt em um banco de dados utilizando os recursos do rust, o framework rockets e uma API, o Twilio, para verificação de dois fatores.
+repositorio do projeto:https://github.com/JoaoS4ntos/Tabalho_LP
 ### CRIPTOGRAFIA
 Para criptografar as senhas para o banco de dados utilizamos o algoritmo argon2, que a partir da String da senha forma um hash de 32 bits, como a maioria desses algoritmos é público e comum serem quebrados por brute-force, para aumentar a segurança aplicamos um salt aleatório ao hash da senha, que consiste em adicionar uma String a frente do hash incrementando a dificuldade de invasões e hackings.
 ### AUTENTICAÇÃO DE DOIS FATORES
