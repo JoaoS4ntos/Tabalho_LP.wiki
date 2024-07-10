@@ -1,0 +1,27 @@
+# GRUPO 7 - 2024.1
+## INTEGRANTES
+* JOÃO PEDRO FERNANDES SANTOS 
+* HENRIQUE GUENA ESPINHA DIAS
+## POR QUE RUST?
+### CONTEXTO
+Rust é uma linguagem compilada de multi-paradigmas que vem ganhando destaque no mercado recebendo investimentos de grandes empresas como Google e Meta além de receber o apoio de grandes instituições como os Estados Unidos da América e ser open sorce, recebendo diversas contribuições da comunidade. O rust busca implementar uma liguagem segura e confiável, de alto desempenho e produtividade.
+### DOMÍNIO DA LINGUAGEM E AVALIAÇÃO
+ A liguagem de programação Rust suporta diversos domínios, porém tem grande força na área de sistema de baixo nível uma que está próximo ao hardware e não trabalha com garbage collector.
+Ao avaliarmos a linguagem Rust é possível compreender seu crescimento nos últimos anos:
+1. LEGIBILIDADE:
+Rust possui uma boa simplicidade universal com operadores de acordo com convenções idiomáticas e uma alta ortogonalidade tendo diversos conjuntos de regras que podem ser aplicados em diferentes contextos e permite uma alta abstração, não carrega tanta estruturas de controle e seus dados são dd fácil Declaração utilizando let, além disso suporta diversas estruturas. Como já citado sua estrutura idiomática é boa além disso possui diversas palavras chave que ampliam sua legibilidade.
+2. CAPACIDADE DE ESCRITA:
+O rust possui uma boa simplicidade sendo capaz de combinar diversas estruturas básicas, porém possui uma significativa ortogonalidade o que pode gerar alta complexidade. Porém isso pode ser compensado com sua alta abstração de dados permitindo suporte para diferentes classes e de subprogramas permitindo alta modularidade.
+3. CONFIABILIDADE
+Esse é o ponto chave da liguagem de programação Rust, o rico sistema de tipos de Rust e seu modelo de ownership garantem segurança de memória e segurança de concorrência — e permite que você elimine muitas categorias de erros durante a compilação.
+4. CUSTO
+Rust é extremamente rápido e gerencia memória eficientemente: sem runtime ou garbage collector, podendo potencializar a performance de serviços críticos, rodar em sistemas embarcados, e facilmente integrar-se a outras linguagens.
+5. PRODUTIVIDADE
+Rust possui uma ótima documentação, um compilador amigável com mensagens de erros úteis, e ferramental de primeira qualidade — uma ferramenta integrada de compilação e gerenciamento de pacotes, suporte inteligente para múltiplos editores com autocompleção e inspeções de tipos, um formatador automático, e muito mais.
+## PROJETO EM RUST
+### PREMISSA
+Na ideia do projeto buscamos implementar uma aplicação web que pudesse aplicar e trabalhar com os recursos de segurança do Rust. Portanto, projetamos uma aplicação que trabalha com criptografia de senhas e armazena documentos txt em um banco de dados utilizando os recursos do rust, o framework rockets e uma API, o Twilio, para verificação de dois fatores.
+### CRIPTOGRAFIA
+Para criptografar as senhas para o banco de dados utilizamos o algoritmo argon2, que a partir da String da senha forma um hash de 32 bits, como a maioria desses algoritmos é público e comum serem quebrados por brute-force, para aumentar a segurança aplicamos um salt aleatório ao hash da senha, que consiste em adicionar uma String a frente do hash incrementando a dificuldade de invasões e hackings.
+### AUTENTICAÇÃO DE DOIS FATORES
+Para incrementar a segurança da aplicação e dos arquivos implementamos uma autenticação de dois fatores a partir da API do twilio, que envia a partir dos servidores deles uma mensagem por SMS com um código de 6 dígitos, ao ser inserido o código ele é verificado no banco de dados do twilio e permite ou não o login do usuário.
