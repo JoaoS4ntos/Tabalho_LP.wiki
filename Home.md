@@ -9,14 +9,28 @@ Rust é uma linguagem compilada de multi-paradigmas que vem ganhando destaque no
  A liguagem de programação Rust suporta diversos domínios, porém tem grande força na área de sistema de baixo nível uma que está próximo ao hardware e não trabalha com garbage collector.
 Ao avaliarmos a linguagem Rust é possível compreender seu crescimento nos últimos anos:
 1. LEGIBILIDADE:
+***
+
 Rust possui uma boa simplicidade universal com operadores de acordo com convenções idiomáticas e uma alta ortogonalidade tendo diversos conjuntos de regras que podem ser aplicados em diferentes contextos e permite uma alta abstração, não carrega tanta estruturas de controle e seus dados são dd fácil Declaração utilizando let, além disso suporta diversas estruturas. Como já citado sua estrutura idiomática é boa além disso possui diversas palavras chave que ampliam sua legibilidade.
+
 2. CAPACIDADE DE ESCRITA:
+***
+
 O rust possui uma boa simplicidade sendo capaz de combinar diversas estruturas básicas, porém possui uma significativa ortogonalidade o que pode gerar alta complexidade. Porém isso pode ser compensado com sua alta abstração de dados permitindo suporte para diferentes classes e de subprogramas permitindo alta modularidade.
+
 3. CONFIABILIDADE
+***
+
 Esse é o ponto chave da liguagem de programação Rust, o rico sistema de tipos de Rust e seu modelo de ownership garantem segurança de memória e segurança de concorrência — e permite que você elimine muitas categorias de erros durante a compilação.
+
 4. CUSTO
+***
+
 Rust é extremamente rápido e gerencia memória eficientemente: sem runtime ou garbage collector, podendo potencializar a performance de serviços críticos, rodar em sistemas embarcados, e facilmente integrar-se a outras linguagens.
+
 5. PRODUTIVIDADE
+***
+
 Rust possui uma ótima documentação, um compilador amigável com mensagens de erros úteis, e ferramental de primeira qualidade — uma ferramenta integrada de compilação e gerenciamento de pacotes, suporte inteligente para múltiplos editores com autocompleção e inspeções de tipos, um formatador automático, e muito mais.
 ## PROJETO EM RUST
 ### PREMISSA
