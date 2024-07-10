@@ -5,18 +5,23 @@
 ## POR QUE RUST?
 ### CONTEXTO
 Rust é uma linguagem compilada de multi-paradigmas que vem ganhando destaque no mercado recebendo investimentos de grandes empresas como Google e Meta além de receber o apoio de grandes instituições como os Estados Unidos da América e ser open sorce, recebendo diversas contribuições da comunidade. O rust busca implementar uma liguagem segura e confiável, de alto desempenho e produtividade.
-### DOMÍNIO DA LINGUAGEM E AVALIAÇÃO
- A liguagem de programação Rust suporta diversos domínios, porém tem grande força na área de sistema de baixo nível uma que está próximo ao hardware e não trabalha com garbage collector.
-Ao avaliarmos a linguagem Rust é possível compreender seu crescimento nos últimos anos:
+### DOMÍNIO DA LINGUAGEM
+ A liguagem de programação Rust possui um domínio muito influenciado pelos aspectos funcionais suportando, por exemplo, concorrência e funções de alta ordem. Dessa forma Rust se consolidou na área de programação de sistemas, dessa forma o seu atrativo para os usuários além da programação de sistemas concorrentes inclui a implementação de sistemas confiáveis uma vez que rust não possui garbage collector e tem grande ênfase na segurança de memória.
+### VERSIONAMENTO
+Uma das caracteristícas fundamentais de rust é o fato de a linguagem ser open-source, dessa forma a linguagem passa por diversas versões por ano sendo a atual e estável a versão 1.79.0, porém já existem releases de outras versões ainda não estáveis e que estão disponiveis para contribuição no gitHub.
+### AVALIAÇÃO DA LINGUAGEM
+Ao avaliarmos a linguagem Rust diante de alguns critérios é possível compreender seu crescimento nos últimos anos:
 1. LEGIBILIDADE:
 ***
 
-Rust possui uma boa simplicidade universal com operadores de acordo com convenções idiomáticas e uma alta ortogonalidade tendo diversos conjuntos de regras que podem ser aplicados em diferentes contextos e permite uma alta abstração, não carrega tanta estruturas de controle e seus dados são dd fácil Declaração utilizando let, além disso suporta diversas estruturas. Como já citado sua estrutura idiomática é boa além disso possui diversas palavras chave que ampliam sua legibilidade.
+Rust possui uma boa simplicidade universal com operadores de acordo com convenções idiomáticas com ampla influência de C e uma alta ortogonalidade tendo diversos conjuntos de regras que podem ser aplicados em diferentes contextos e permite uma alta abstração, não carrega tanta estruturas de controle e seus dados são de fácil Declaração utilizando let, além disso suporta diversas estruturas. Como já citado sua estrutura idiomática é boa além disso possui diversas palavras chave que ampliam sua legibilidade.
+Por exemplo:
 
 2. CAPACIDADE DE ESCRITA:
 ***
 
 O rust possui uma boa simplicidade sendo capaz de combinar diversas estruturas básicas, porém possui uma significativa ortogonalidade o que pode gerar alta complexidade. Porém isso pode ser compensado com sua alta abstração de dados permitindo suporte para diferentes classes e de subprogramas permitindo alta modularidade.
+
 
 3. CONFIABILIDADE
 ***
