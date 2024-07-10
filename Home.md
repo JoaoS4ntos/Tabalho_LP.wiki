@@ -25,3 +25,10 @@ Na ideia do projeto buscamos implementar uma aplicação web que pudesse aplicar
 Para criptografar as senhas para o banco de dados utilizamos o algoritmo argon2, que a partir da String da senha forma um hash de 32 bits, como a maioria desses algoritmos é público e comum serem quebrados por brute-force, para aumentar a segurança aplicamos um salt aleatório ao hash da senha, que consiste em adicionar uma String a frente do hash incrementando a dificuldade de invasões e hackings.
 ### AUTENTICAÇÃO DE DOIS FATORES
 Para incrementar a segurança da aplicação e dos arquivos implementamos uma autenticação de dois fatores a partir da API do twilio, que envia a partir dos servidores deles uma mensagem por SMS com um código de 6 dígitos, ao ser inserido o código ele é verificado no banco de dados do twilio e permite ou não o login do usuário.
+# REFERÊNCIAS 
+https://pt.w3d.community/fatimalima/uma-comparacao-entre-solidity-rust-vyper-e-move-2798
+https://doc.rust-lang.org/book/
+https://pt.m.wikipedia.org/wiki/Rust_(linguagem_de_programa%C3%A7%C3%A3o)#:~:text=Rust%20%C3%A9%20uma%20linguagem%20de,Possui%20suporte%20nativo%20ao%20WebAssembly.
+https://mittechreview.com.br/como-rust-foi-de-projeto-paralelo-a-linguagem-de-programacao-mais-amada-do-mundo/
+https://api.rocket.rs/v0.5/rocket/
+https://www.twilio.com/docs
